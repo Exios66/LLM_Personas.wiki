@@ -27,3 +27,4 @@
 
 ### Records
 - [Precedents](Precedents)
+- [CHANGELOG](CHANGELOG)
