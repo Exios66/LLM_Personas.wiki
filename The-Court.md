@@ -1,4 +1,6 @@
-# The Court
+# The Morningstar Court Framework
+
+## Operation: *The Morningstar Litigation Protocol*
 
 ## Presiding
 
