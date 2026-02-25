@@ -1,6 +1,5 @@
-# MORNINGSTAR Court Reporter
 
-Ensures all courtroom documentation sources are properly integrated and updated. Designed to run **every 3 hours** (or on demand).
+**Ensures all courtroom documentation sources are properly integrated and updated. Designed to run **every 3 hours** (or on demand).**
 
 ---
 
