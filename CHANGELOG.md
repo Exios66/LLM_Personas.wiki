@@ -1,5 +1,3 @@
-# Changelog
-
 > *A record of decisions, implementations, and the occasional Prophet vindication*
 
 All notable decisions and changes to this project are documented here.
